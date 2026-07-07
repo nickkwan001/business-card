@@ -1,0 +1,48 @@
+body{
+    margin: 60px;
+    font-family: Times New Roman, Verdana, Tahoma, sans-serif;
+}
+
+.card{
+    display: flex;
+    padding: 20px;
+    justify-content: space-around;
+    align-items: center;
+    width: 500px;
+    margin: 0 auto;
+    text-align: center;
+    color: #2b2839;
+    background-color: #a2d2ff;
+    border: 6px solid #6a4c93;
+    border-radius: 20px;
+}
+
+@keyframes myAnimation {
+  from {background-color: #a2d2ff;}
+  to {background-color: #5390d9;}
+}
+
+.hover:hover{
+    transition: 1s;
+    transform: scale(1.2);
+    box-shadow: 4px 16px 16px 0 rgba(0,0,0,0.6);
+    animation-name: myAnimation;
+    animation-duration: 2s;
+}
+
+.info-bg{
+    margin: 10px;
+    background-color: #e7d7c1;
+    border-radius: 10px;
+    width: 220px;
+    padding: 2px;
+}
+
+.logo{
+    width: 200px;
+}
+
+.photo{
+    width: 200px;
+    height: 200px;
+}
