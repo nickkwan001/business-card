@@ -28,6 +28,7 @@ body{
     box-shadow: 4px 16px 16px 0 rgba(0,0,0,0.6);
     animation-name: myAnimation;
     animation-duration: 2s;
+    animation-fill-mode: forwards;
 }
 
 .info-bg{
